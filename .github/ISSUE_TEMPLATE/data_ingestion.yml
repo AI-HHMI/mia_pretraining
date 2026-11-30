@@ -266,3 +266,13 @@ body:
   attributes:
     label: Step 29. Notes (optional)
     description: Anything about the data (how it was made, tiling artifacts, why it replaces an earlier one).
+- type: textarea
+  id: related_data
+  attributes:
+    label: Step 30. Related issues, links and why (optional)
+    description: |
+      Data or issues this one is related to, one per line: the issue, a link, and why it is related (a sibling acquisition, the source dataset of this crop, the same sample imaged again, a replacement for an older one). Leave any part empty.
+      Format of a line: issue | link | why
+    placeholder: |
+      mia_pretraining#440 | https://fileglancer.int.janelia.org/browse/groups_miaai_miaai/lmd-v0.0.1/data/exm-drosophila-rubinlab-Valentina-iSIM-Hari-101626 | same lab, imaged three days earlier
+      mia_annotation#31 | | sibling annotation of that dataset
