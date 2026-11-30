@@ -34,6 +34,7 @@ What each step asks for:
 | 18 to 25 | the labels that come with the data (leave empty when there are none): where they are, what they segment (cell, neuron, nucleus, mitochondria, ...), instance or semantic, where they come from (manual, automatic prediction, proofread, public), how much they cover, the class table of a semantic label, who made them and when |
 | 26 to 27 | license (CC BY 4.0 for Janelia data, another public license, or not stated at the source) and publication |
 | 28 to 29 | who to hand it to, and notes |
+| 30 | related issues, links and why (optional): one item per line, `issue \| link \| why`, for example `mia_pretraining#440 \| https://fileglancer.int.janelia.org/browse/... \| same lab, imaged three days earlier` |
 
 ### The crop box
 
